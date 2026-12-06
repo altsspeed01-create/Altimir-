@@ -1,0 +1,45 @@
+Cooperativa Ambiental Reciclar para Brilhar Angola: recolha de lixo porta a porta e em estabelecimentos comerciais.
+
+## Prototype Navigation Spec
+
+### Screens
+1. Página Principal com Fundo Animado - Reciclar Para Brilhar — Initial Screen
+2. Como Aderir - Reciclar Para Brilhar
+3. Serviços - Reciclar Para Brilhar
+4. Cobertura - Reciclar Para Brilhar
+5. Sobre Nós - Reciclar Para Brilhar
+
+### Navigation Flow
+- Página Principal com Fundo Animado - Reciclar Para Brilhar:
+  - Element (xpath: `//a[contains(., 'Sobre')]`) → Sobre Nós - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Serviços')]`) → Serviços - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Cobertura')]`) → Cobertura - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Como Aderir')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Aderir Agora')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Saber Mais')]`) → Sobre Nós - Reciclar Para Brilhar (push transition)
+- Serviços - Reciclar Para Brilhar:
+  - Element (xpath: `//a[contains(., 'Início')]`) → Página Principal com Fundo Animado - Reciclar Para Brilhar (push_back transition)
+  - Element (xpath: `//a[contains(., 'Sobre')]`) → Sobre Nós - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Cobertura')]`) → Cobertura - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Como Aderir')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//button[contains(., 'Aderir Agora')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//button[contains(., 'Selecionar Plano')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+- Cobertura - Reciclar Para Brilhar:
+  - Element (xpath: `//a[contains(., 'Início')]`) → Página Principal com Fundo Animado - Reciclar Para Brilhar (push_back transition)
+  - Element (xpath: `//a[contains(., 'Sobre')]`) → Sobre Nós - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Serviços')]`) → Serviços - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Como Aderir')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//button[contains(., 'Aderir Agora')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+- Como Aderir - Reciclar Para Brilhar:
+  - Element (xpath: `//a[contains(., 'Início')]`) → Página Principal com Fundo Animado - Reciclar Para Brilhar (push_back transition)
+  - Element (xpath: `//a[contains(., 'Sobre')]`) → Sobre Nós - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Serviços')]`) → Serviços - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Cobertura')]`) → Cobertura - Reciclar Para Brilhar (push transition)
+- Sobre Nós - Reciclar Para Brilhar:
+  - Element (xpath: `//nav//a[contains(., 'Início')]`) → Página Principal com Fundo Animado - Reciclar Para Brilhar (push_back transition)
+  - Element (xpath: `//nav//a[contains(., 'Serviços')]`) → Serviços - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//nav//a[contains(., 'Cobertura')]`) → Cobertura - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//nav//a[contains(., 'Como Aderir')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+  - Element (xpath: `//a[contains(., 'Aderir Agora')]`) → Como Aderir - Reciclar Para Brilhar (push transition)
+
+Make sure the screen are connected as defined in the navigation flow.

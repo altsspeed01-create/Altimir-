@@ -1,0 +1,309 @@
+<!DOCTYPE html><html lang="pt"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Sobre Nós - Reciclar Para Brilhar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<!-- BEGIN: FontAwesome -->
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" referrerpolicy="no-referrer" rel="stylesheet">
+<!-- END: FontAwesome -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              blue: '#001b79',
+              green: '#80ff80',
+              darkgreen: '#1b8a1b',
+              gray: '#f3f4f6',
+              dark: '#1e293b'
+            }
+          },
+          animation: {
+            'spin-slow': 'spin 20s linear infinite',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-20px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="background-animation">
+    .animated-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: -1;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #ffffff 0%, #f0fdf4 100%);
+    }
+    .bg-image-container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 150vw;
+      height: 150vw;
+      max-width: 1500px;
+      max-height: 1500px;
+      opacity: 0.05;
+      pointer-events: none;
+    }
+    .bg-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      animation: spin 60s linear infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+<style id="sweezy-cursors--styles">
+      body a,
+      body button,
+      body [type='button'],
+      body input[type='reset'],
+      body input[type='submit'],
+      body [role="button"],
+      ::-webkit-search-cancel-button,
+      ::-webkit-search-decoration,
+      ::-webkit-scrollbar-button, 
+      ::-webkit-file-upload-button,
+      body .sweezy-custom-cursor-hover,
+      body button.sweezy-custom-cursor-hover,
+      body a.sweezy-custom-cursor-hover {
+        cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAUpJREFUWEfd1z9OAkEUx/HvXsCEC3gIb0BjJYnUUkDtDTyBjaGiIzHUkGhDAg2YaEk4BDbaWUlCA3lxttnswnu785bEbfizk3mfnflldibh7xoAl0Ar/K7tIwH6wDVwAUyAB2Bbl0AA+0yxG2AFfNeByANI3S4wOifgF1jUkYmiEZCH/wJmwD0gIJfrGCAt6JoJDcA1E1qAWya0ALdMWABpJu6Ad+AzRirLAKJmoixAMvECdKqOQlmA1N2ExarSOlEFECUTMQCVMhELIIhXoG3NRExAmomeBRETkNa9BdbadcIDYMqEF0CdiX8LkAyMgcdTgfQaAfWe0gL4MOwR5V2xO/X0cl8LGIYzw1zTqaWNBjAFnoClpWNtWw2gAfxoO7S2OwZ4A5rWDq3tiwBuc54FCkB2NlfhdCz3Xec8DyD/PYfzoHx3nfMs4AD4dVYhVaONeQAAAABJRU5ErkJggg==") 0 0, pointer !important;
+      }
+    
+      html,
+      body,
+      body select,
+      body .sweezy-custom-cursor-default-hover {
+        cursor: url("data:image/png;base64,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") 0 0, auto !important;
+      }
+    </style></head>
+<body class="font-sans text-brand-dark antialiased min-h-screen flex flex-col relative" data-mode="connect">
+<!-- BEGIN: Animated Background -->
+<div aria-hidden="true" class="animated-bg">
+<div class="bg-image-container">
+<img alt="Background Pattern" class="bg-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPqCr6n0GGL0loNgXmyO2Yw_5KbmPLE13H2o-0wO643pd925GuGUMquv1bXrQPfL6tEJkCaCk87CLCsCzY_LtX0yJF4sn34z_kEFMuvD__Nb1vqkMj7BC-whlj-VAR5Q2TerpTLpzYXMFrGHWKLLQ2yFwTMPMePZ6B5GpLT60yReM9jXRN2c2h3sSkDvHFPTlALg6e6JsWxXWdhyZUoTB49sHTBow-z_bV_NtFVWGzf3r9tR_ZPlxiHlt8ASx6G576rQ">
+</div>
+</div>
+<!-- END: Animated Background -->
+<!-- BEGIN: Header -->
+<header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<!-- Logo -->
+<div class="flex-shrink-0 flex items-center">
+<a class="flex items-center gap-3" href="#">
+<img alt="Reciclar Para Brilhar Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCALB02EuJDsLRiIY4d3TIAWWI-CTt8FWBntKJS8V6FgnpTmwJpFAd4KmZM95yOZUfYekbG9RwMh_pe95UzsElDxetAL2W3AWehg-Aa8JxnDz0RMLrJQJXyHPFzsQZothysy0W_pxJ1Q8VnYiDQDpm5zj_9xz7utYC5bjYZrg6Wrdf8BB1XBHWIg6dSfQAFz8yz9jQUz8oYTkn34BXkxdV-OlHMM8dg7KmN5-5L2Q_Gf4per5I9-ngfniAtE7VliEyB4A">
+<span class="font-bold text-lg text-brand-blue leading-tight">Reciclar Para<br>Brilhar</span>
+</a>
+</div>
+<!-- Navigation -->
+<nav class="hidden md:flex space-x-8">
+<a class="text-gray-500 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors border-b-2 border-transparent hover:border-brand-green" href="#">Início</a>
+<a class="text-brand-blue px-3 py-2 text-sm font-medium border-b-2 border-brand-green" href="#">Sobre</a>
+<a class="text-gray-500 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors border-b-2 border-transparent hover:border-brand-green" href="#">Serviços</a>
+<a class="text-gray-500 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors border-b-2 border-transparent hover:border-brand-green" href="#">Cobertura</a>
+<a class="text-gray-500 hover:text-brand-blue px-3 py-2 text-sm font-medium transition-colors border-b-2 border-transparent hover:border-brand-green" href="#">Como Aderir</a>
+</nav>
+<!-- CTA Button -->
+<div class="hidden md:flex items-center">
+<a class="bg-brand-green hover:bg-green-400 text-brand-blue font-semibold py-2 px-6 rounded-full transition-colors flex items-center gap-2 shadow-md" href="#">
+            Aderir Agora
+            <i class="fa-solid fa-arrow-right text-sm"></i>
+</a>
+</div>
+<!-- Mobile menu button -->
+<div class="flex items-center md:hidden">
+<button aria-expanded="false" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-brand-blue" type="button" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="sr-only">Abrir menu principal</span>
+<i class="fa-solid fa-bars text-xl"></i>
+</button>
+</div>
+</div>
+</div>
+<div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-4 space-y-2 shadow-lg"><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-brand-blue hover:bg-gray-50">Início</a><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-brand-blue bg-green-50 border-l-4 border-brand-green">Sobre</a><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-brand-blue hover:bg-gray-50">Serviços</a><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-brand-blue hover:bg-gray-50">Cobertura</a><a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-brand-blue hover:bg-gray-50">Como Aderir</a><div class="pt-2"><a href="#" class="w-full bg-brand-green hover:bg-green-400 text-brand-blue font-semibold py-2.5 px-6 rounded-full transition-colors flex items-center justify-center gap-2 shadow-md">Aderir Agora <i class="fa-solid fa-arrow-right text-sm"></i></a></div></div></header>
+<!-- END: Header -->
+<!-- BEGIN: Main Content -->
+<main class="flex-grow z-10">
+<!-- BEGIN: Hero Section -->
+<section class="py-20 lg:py-28 relative">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-100 text-brand-darkgreen text-sm font-semibold mb-6">
+<i class="fa-solid fa-leaf"></i>
+          CONHEÇA A NOSSA HISTÓRIA
+        </div>
+<h1 class="md:text-5xl lg:text-6xl font-extrabold text-brand-blue tracking-tight mb-8 text-3xl">
+          Sobre a Nossa Cooperativa
+        </h1>
+<p class="mt-4 max-w-3xl mx-auto text-gray-600 leading-relaxed text-base md:text-xl">
+          Nascida do desejo de transformar Angola através da sustentabilidade, a Cooperativa Reciclar Para Brilhar tem trabalhado incansavelmente para educar, recolher e reciclar. A nossa história é construída por cada cidadão que decide fazer a diferença, um resíduo de cada vez.
+        </p>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: Missão, Visão e Valores -->
+<section class="py-16 bg-white/60 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="font-bold text-brand-blue text-2xl md:text-3xl">O Nosso Propósito</h2>
+<p class="mt-4 text-gray-600 max-w-2xl mx-auto text-base md:text-lg">Os pilares que guiam a nossa ação diária em prol de um ambiente mais limpo.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Missão -->
+<div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100 text-center hover:shadow-xl transition-shadow transform hover:-translate-y-1 duration-300">
+<div class="w-16 h-16 mx-auto bg-blue-50 rounded-full flex items-center justify-center mb-6">
+<i class="fa-solid fa-bullseye text-2xl text-brand-blue"></i>
+</div>
+<h3 class="text-xl font-bold text-brand-blue mb-4">Missão</h3>
+<p class="text-gray-600 text-base md:text-lg">Implementar práticas sustentáveis de gestão de resíduos, fomentando a educação ambiental e contribuindo ativamente para comunidades mais limpas e saudáveis.</p>
+</div>
+<!-- Visão -->
+<div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100 text-center hover:shadow-xl transition-shadow transform hover:-translate-y-1 duration-300">
+<div class="w-16 h-16 mx-auto bg-green-50 rounded-full flex items-center justify-center mb-6">
+<i class="fa-regular fa-eye text-2xl text-brand-darkgreen"></i>
+</div>
+<h3 class="text-xl font-bold text-brand-blue mb-4">Visão</h3>
+<p class="text-gray-600 text-base md:text-lg">Ser a principal referência em sustentabilidade e reciclagem em Angola, inspirando uma mudança cultural profunda na forma como a sociedade lida com o meio ambiente.</p>
+</div>
+<!-- Valores -->
+<div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100 text-center hover:shadow-xl transition-shadow transform hover:-translate-y-1 duration-300">
+<div class="w-16 h-16 mx-auto bg-blue-50 rounded-full flex items-center justify-center mb-6">
+<i class="fa-solid fa-handshake-angle text-2xl text-brand-blue"></i>
+</div>
+<h3 class="text-xl font-bold text-brand-blue mb-4">Valores</h3>
+<p class="text-gray-600 text-base md:text-lg">Sustentabilidade, Transparência, Compromisso Social, Inovação Ambiental e Empoderamento das comunidades locais.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Missão, Visão e Valores -->
+<!-- BEGIN: Serviços Detalhados -->
+<section class="py-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="font-bold text-brand-blue text-2xl md:text-3xl">Os Nossos Serviços</h2>
+<p class="mt-4 text-gray-600 max-w-2xl mx-auto text-base md:text-lg">Soluções integradas de gestão de resíduos para cada necessidade.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Residencial -->
+<div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-gray-100">
+<div class="bg-brand-blue p-8 text-white">
+<div class="flex items-center gap-4 mb-4">
+<i class="fa-solid fa-house-chimney text-3xl"></i>
+<h3 class="font-bold text-xl md:text-2xl">Serviço Residencial</h3>
+</div>
+<p class="text-blue-100">Para famílias e condomínios que procuram comodidade e responsabilidade ambiental.</p>
+</div>
+<div class="p-8">
+<p class="text-gray-600 mb-6 leading-relaxed">
+                O nosso serviço residencial foi desenhado para facilitar a reciclagem no conforto do seu lar. Fornecemos os contentores adequados e garantimos uma recolha regular, assegurando que o lixo doméstico é encaminhado para os canais de reciclagem corretos, evitando a acumulação e a poluição local.
+              </p>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-circle-check text-brand-darkgreen mt-1"></i>
+<span class="text-gray-700">Recolha programada (3x por semana ou diária)</span>
+</li>
+<li class="flex items-start gap-3"></li>
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-circle-check text-brand-darkgreen mt-1"></i>
+<span class="text-gray-700">Apoio ao cliente dedicado</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Comercial -->
+<div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-gray-100">
+<div class="bg-brand-darkgreen p-8 text-white">
+<div class="flex items-center gap-4 mb-4">
+<i class="fa-solid fa-store text-3xl"></i>
+<h3 class="font-bold text-xl md:text-2xl">Serviço Comercial</h3>
+</div>
+<p class="text-green-100">Para estabelecimentos e empresas comprometidas com a sustentabilidade.</p>
+</div>
+<div class="p-8">
+<p class="text-gray-600 mb-6 leading-relaxed">
+                Entendemos que diferentes negócios geram diferentes tipos e volumes de resíduos. Oferecemos planos adaptados para restaurantes, lojas, escritórios e pequenas indústrias, garantindo o cumprimento das normas ambientais e promovendo a imagem verde da sua empresa.
+              </p>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-circle-check text-brand-darkgreen mt-1"></i>
+<span class="text-gray-700">Planos escaláveis consoante o volume de resíduos</span>
+</li>
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-circle-check text-brand-darkgreen mt-1"></i>
+<span class="text-gray-700">Gestão de resíduos orgânicos e recicláveis secos</span>
+</li>
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-circle-check text-brand-darkgreen mt-1"></i>
+<span class="text-gray-700">Certificado mensal de reciclagem para a sua empresa</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Serviços Detalhados -->
+<!-- BEGIN: CTA Section -->
+<section class="py-16 mb-10">
+<div class="max-w-4xl mx-auto text-center px-4">
+<h2 class="font-bold text-brand-blue mb-6 text-2xl md:text-3xl">Faça Parte da Mudança</h2>
+<p class="text-gray-600 mb-8 text-base md:text-lg">Junte-se a nós hoje e ajude a construir uma Angola mais verde para as futuras gerações.</p>
+<a class="inline-flex items-center justify-center bg-brand-green hover:bg-green-400 text-brand-blue font-bold text-lg py-4 px-10 rounded-full transition-transform transform hover:scale-105 shadow-xl gap-3" href="#">
+          Aderir Agora
+          <i class="fa-solid fa-arrow-right"></i>
+</a>
+</div>
+</section>
+<!-- END: CTA Section -->
+</main>
+<!-- END: Main Content -->
+<!-- BEGIN: Footer -->
+<footer class="bg-brand-blue text-white py-12 border-t border-blue-800 z-10 mt-auto">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<!-- Footer Logo -->
+<div class="flex items-center gap-4">
+<div class="bg-white p-2 rounded-lg">
+<img alt="Logo" class="w-12 h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFmsD8Qhsjq7rr0yqVboHy_nSM4pDdSu4A1EOG5EvUkV545lymiTu7AJZ0Zw2qJoDV5cUDrya_zeqH9v-_URh1ZEC67BA7-bhWikKvmrKHcXz6JPbARniopMpJT0uAPmkabEW_3EydlO6Znjt6XRpGypY_ux3Hjm7q9ggyvYG6o88wGz-C1mf7xi22G_myCbkR1_DJkiRKDEMuZUuohfKQY8LOz9pcaFZtK75Cdf7f5Nqw9TXAiccnEcYRzlWejY_Ktw">
+</div>
+<div>
+<h4 class="font-bold text-xl text-brand-green">Reciclar Para</h4>
+<h4 class="font-bold text-xl text-brand-green">Brilhar</h4>
+</div>
+</div>
+<!-- Footer Links -->
+<div class="flex flex-wrap justify-center gap-6 text-sm font-medium text-blue-200">
+<a class="hover:text-white transition-colors" href="#">Privacidade</a>
+<a class="hover:text-white transition-colors" href="#">Termos de Serviço</a>
+<a class="hover:text-white transition-colors" href="#">Contactos</a>
+</div>
+<!-- Copyright -->
+<div class="text-sm text-blue-300 text-center md:text-right">
+<p>© 2024 Cooperativa Ambiental Reciclar Para Brilhar Angola.</p>
+<p>Todos os direitos reservados.</p>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+
+
+</body></html>

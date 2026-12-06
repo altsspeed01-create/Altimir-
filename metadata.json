@@ -1,0 +1,6 @@
+{
+  "name": "Reciclar Para Brilhar Angola",
+  "description": "Cooperativa Ambiental Reciclar para Brilhar Angola: recolha de lixo porta a porta e em estabelecimentos comerciais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,394 @@
+<!DOCTYPE html><html lang="pt"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Serviços - Reciclar Para Brilhar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-container": "#007305",
+                      "inverse-primary": "#bac3ff",
+                      "secondary-fixed": "#76ff64",
+                      "primary-container": "#001b79",
+                      "on-surface": "#191c1d",
+                      "on-primary-container": "#7889e7",
+                      "surface": "#f8f9fa",
+                      "surface-container-highest": "#e1e3e4",
+                      "primary": "#000c46",
+                      "secondary": "#006e04",
+                      "secondary-fixed-dim": "#4ae33e",
+                      "primary-fixed": "#dee1ff",
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-error-container": "#93000a",
+                      "surface-dim": "#d9dadb",
+                      "surface-tint": "#4557b1",
+                      "on-secondary-fixed-variant": "#005302",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#82cfff",
+                      "surface-container": "#edeeef",
+                      "on-error": "#ffffff",
+                      "surface-container-high": "#e7e8e9",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-bright": "#f8f9fa",
+                      "inverse-surface": "#2e3132",
+                      "on-tertiary-container": "#009ad3",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#c6e7ff",
+                      "tertiary-container": "#002c40",
+                      "outline-variant": "#c5c5d4",
+                      "background": "#f8f9fa",
+                      "on-background": "#191c1d",
+                      "on-secondary-fixed": "#002200",
+                      "outline": "#757683",
+                      "on-primary-fixed": "#001159",
+                      "tertiary": "#001623",
+                      "on-tertiary-fixed": "#001e2d",
+                      "on-primary-fixed-variant": "#2b3e97",
+                      "secondary-container": "#67fe56",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface-variant": "#454652",
+                      "error-container": "#ffdad6",
+                      "surface-variant": "#e1e3e4",
+                      "error": "#ba1a1a",
+                      "primary-fixed-dim": "#bac3ff",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#004c6b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap-desktop": "120px",
+                      "max-width": "1280px",
+                      "margin-mobile": "20px",
+                      "base": "8px",
+                      "margin-desktop": "80px",
+                      "section-gap-mobile": "64px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Public Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Public Sans"
+                      ],
+                      "label-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "56px",
+                              {
+                                      "lineHeight": "64px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .spin-slow {
+            animation: spin 60s linear infinite;
+        }
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        .soft-shadow {
+            box-shadow: 0px 10px 30px rgba(0, 27, 121, 0.05);
+        }
+      </style>
+<style id="sweezy-cursors--styles">
+      body a,
+      body button,
+      body [type='button'],
+      body input[type='reset'],
+      body input[type='submit'],
+      body [role="button"],
+      ::-webkit-search-cancel-button,
+      ::-webkit-search-decoration,
+      ::-webkit-scrollbar-button, 
+      ::-webkit-file-upload-button,
+      body .sweezy-custom-cursor-hover,
+      body button.sweezy-custom-cursor-hover,
+      body a.sweezy-custom-cursor-hover {
+        cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAUpJREFUWEfd1z9OAkEUx/HvXsCEC3gIb0BjJYnUUkDtDTyBjaGiIzHUkGhDAg2YaEk4BDbaWUlCA3lxttnswnu785bEbfizk3mfnflldibh7xoAl0Ar/K7tIwH6wDVwAUyAB2Bbl0AA+0yxG2AFfNeByANI3S4wOifgF1jUkYmiEZCH/wJmwD0gIJfrGCAt6JoJDcA1E1qAWya0ALdMWABpJu6Ad+AzRirLAKJmoixAMvECdKqOQlmA1N2ExarSOlEFECUTMQCVMhELIIhXoG3NRExAmomeBRETkNa9BdbadcIDYMqEF0CdiX8LkAyMgcdTgfQaAfWe0gL4MOwR5V2xO/X0cl8LGIYzw1zTqaWNBjAFnoClpWNtWw2gAfxoO7S2OwZ4A5rWDq3tiwBuc54FCkB2NlfhdCz3Xec8DyD/PYfzoHx3nfMs4AD4dVYhVaONeQAAAABJRU5ErkJggg==") 0 0, pointer !important;
+      }
+    
+      html,
+      body,
+      body select,
+      body .sweezy-custom-cursor-default-hover {
+        cursor: url("data:image/png;base64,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") 0 0, auto !important;
+      }
+    </style></head>
+<body class="bg-background text-on-background font-body-md antialiased relative overflow-x-hidden min-h-screen flex flex-col">
+<!-- Ambient Background -->
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden flex items-center justify-center opacity-[0.03]">
+<img alt="Recycling Icon Background" class="w-[120vw] h-[120vw] max-w-none spin-slow object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8R0RVEXd-GIgZYn_IlSDCcYHSVZpm0Af9qh0qVPBg9f0M5uci5hctN6LRAkEBoZZTFhjcq3srvf2dsAhaImW6seCW2Mrjnl6rASa0iB0B_6IVGagTCici6QDlR7g_0P-jxXtPPUANNCWq7Y7h5hWARpTcz4gHSnnDICj7Nqd1ZyzPW710zZBFFHnFvXdee3SfYqEApbEEuwloJjrqFz9mYeciO3wwDm41nRg1zm6UY6Fo9cyzltyUE4gCJiTZBblGxA">
+</div>
+<!-- TopNavBar -->
+<header class="bg-surface/95 dark:bg-on-surface/95 text-primary dark:text-primary-fixed border-b border-outline-variant/30 backdrop-blur-md w-full top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto h-20">
+<div class="text-label-md font-headline-lg text-primary dark:text-primary-fixed tracking-tight">
+                Reciclar Para Brilhar
+            </div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="text-on-surface-variant hover:text-secondary duration-200 transition-colors font-label-md text-label-md" href="#">Início</a>
+<a class="text-on-surface-variant hover:text-secondary duration-200 transition-colors font-label-md text-label-md" href="#">Sobre</a>
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 opacity-80 transition-opacity font-label-md text-label-md" href="#">Serviços</a>
+<a class="text-on-surface-variant hover:text-secondary duration-200 transition-colors font-label-md text-label-md" href="#">Cobertura</a>
+<a class="text-on-surface-variant hover:text-secondary duration-200 transition-colors font-label-md text-label-md" href="#">Como Aderir</a>
+</nav>
+<button class="hidden md:flex bg-secondary text-on-secondary px-6 py-2 rounded-full font-label-md text-label-md hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">
+                Aderir Agora
+            </button>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-outline-variant/30 px-margin-mobile py-4 space-y-3"><nav class="flex flex-col gap-3"><a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md py-1" href="#">Início</a><a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md py-1" href="#">Sobre</a><a class="text-secondary font-bold font-label-md text-label-md py-1" href="#">Serviços</a><a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md py-1" href="#">Cobertura</a><a class="text-on-surface-variant hover:text-secondary font-label-md text-label-md py-1" href="#">Como Aderir</a></nav><button class="w-full bg-secondary text-on-secondary px-6 py-2.5 rounded-full font-label-md text-label-md hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Aderir Agora</button></div></header>
+<main class="flex-grow flex flex-col gap-section-gap-mobile md:gap-section-gap-desktop py-12 md:py-24 max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<!-- Header Section -->
+<section class="text-center max-w-3xl mx-auto space-y-6">
+<h1 class="font-display-lg text-primary text-3xl md:text-display-lg">Nossos Serviços de <span class="text-secondary">Recolha</span></h1>
+<p class="font-body-lg text-on-surface-variant text-base md:text-body-lg">Soluções profissionais e sustentáveis de gestão de resíduos adaptadas para residências, comércio e restauração em Angola.</p>
+</section>
+<!-- Bento Grid Layout for Services -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Planos Residenciais -->
+<div class="md:col-span-12 lg:col-span-7 space-y-6">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">home</span>
+</div>
+<h2 class="font-headline-md text-primary text-xl md:text-headline-md">Planos Residenciais</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Plano Económico -->
+<div class="bg-surface rounded-xl p-8 soft-shadow border border-outline-variant/50 hover:border-secondary transition-colors flex flex-col">
+<div class="mb-4">
+<h3 class="font-headline-md text-[24px] font-semibold text-primary">Plano Económico</h3>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg text-secondary">3.500</span>
+<span class="text-on-surface-variant font-label-md">Kz/mês</span>
+</div>
+</div>
+<ul class="space-y-4 mb-8 flex-grow">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-1">check_circle</span>
+<span class="text-on-surface-variant">Recolha 3x por semana</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-1">check_circle</span>
+<span class="text-on-surface-variant">Segundas, Quartas e Sextas</span>
+</li>
+</ul>
+<button class="w-full py-3 px-6 rounded-full border-2 border-primary text-primary font-label-md hover:bg-primary hover:text-on-primary transition-colors">
+                            Selecionar Plano
+                        </button>
+</div>
+<!-- Plano Completo -->
+<div class="bg-primary rounded-xl p-8 soft-shadow relative overflow-hidden flex flex-col">
+<div class="absolute top-0 right-0 bg-secondary text-on-secondary px-4 py-1 rounded-bl-lg font-label-md text-[12px]">
+                            Recomendado
+                        </div>
+<div class="mb-4 relative z-10">
+<h3 class="font-headline-md text-[24px] font-semibold text-on-primary">Plano Completo</h3>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg text-secondary-fixed">5.000</span>
+<span class="text-inverse-primary font-label-md">Kz/mês</span>
+</div>
+</div>
+<ul class="space-y-4 mb-8 flex-grow relative z-10">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-1">check_circle</span>
+<span class="text-primary-fixed">Recolha diária</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px] mt-1">check_circle</span>
+<span class="text-primary-fixed">Segunda a Sábado</span>
+</li>
+</ul>
+<button class="w-full py-3 px-6 rounded-full bg-secondary text-on-secondary font-label-md hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors relative z-10">
+                            Selecionar Plano
+                        </button>
+</div>
+</div>
+</div>
+<!-- Setor Comercial e Alimentação -->
+<div class="md:col-span-12 lg:col-span-5 bg-surface-container-lowest rounded-xl p-8 soft-shadow border border-outline-variant/50 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<h2 class="font-headline-md text-primary text-xl md:text-[24px]">Restaurantees</h2>
+</div>
+<p class="text-on-surface-variant mb-6">Plano Único para Restaurantes, Cantinas e Hamburguerias com elevada produção de resíduos orgânicos.</p>
+<div class="bg-surface rounded-lg p-6 mb-8 border-l-4 border-secondary">
+<div class="flex items-baseline gap-1 mb-2">
+<span class="font-headline-lg text-[32px] font-bold text-primary">20.000</span>
+<span class="text-on-surface-variant font-label-md">Kz/mês</span>
+</div>
+<div class="flex items-center gap-2 text-secondary font-label-md">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+                            Recolha Diária Obrigatória
+                        </div>
+</div>
+</div>
+<button class="w-full py-3 px-6 rounded-full bg-primary text-on-primary font-label-md hover:bg-primary-fixed-variant transition-colors">
+                    Solicitar Orçamento
+                </button>
+</div>
+<!-- Lojas e Comércio Geral -->
+<div class="md:col-span-12 bg-surface rounded-xl p-8 soft-shadow border border-outline-variant/50">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<h2 class="font-headline-md text-primary text-xl md:text-headline-md">Lojas e Comércio Geral</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Comércio Económica -->
+<div class="flex justify-between items-center p-6 bg-background rounded-lg border border-outline-variant/30">
+<div>
+<h3 class="font-headline-md text-[20px] text-primary mb-1">Opção Económica</h3>
+<p class="text-on-surface-variant">Recolha 3x por semana</p>
+</div>
+<div class="text-right">
+<div class="font-headline-md text-[24px] text-primary">15.000 Kz</div>
+<div class="text-on-surface-variant text-sm">/mês</div>
+</div>
+</div>
+<!-- Comércio Premium -->
+<div class="flex justify-between items-center p-6 bg-primary-fixed/20 rounded-lg border border-primary/20">
+<div>
+<h3 class="font-headline-md text-[20px] text-primary mb-1">Opção Premium</h3>
+<p class="text-on-surface-variant">Recolha diária (segunda a sábado)</p>
+</div>
+<div class="text-right">
+<div class="font-headline-md text-[24px] text-primary">25.000 Kz</div>
+<div class="text-on-surface-variant text-sm">/mês</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Benefícios Incluídos (Glassmorphism highlight) -->
+<div class="md:col-span-12 relative rounded-xl overflow-hidden mt-8">
+<div class="absolute inset-0 bg-cover bg-center z-0 opacity-20 grayscale mix-blend-multiply" data-alt="A macro shot of vibrant green recycled plastic pellets arranged in an abstract, flowing pattern on a clean white surface. Soft, high-key studio lighting creates a modern, bright aesthetic highlighting sustainability and clean recycling processes." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCpgySLNJgnDP-fUsprsgbM-yeBOV3N6ORg60gtSAnhqQNGuNY8qRVP6XwUGbuGpxwAzAW3gvurOsob_ktFY1o0DOYBd4q4cYjM4z2Ch7PUocv-KS-fZFzrieHK44CJ9izx_-eeMJ9PwjI4tpRK7JObnsip-KKJioJQ4T3KA8t0IGNlWLySLMnPPX01C5yi3ynknUC52cpMeRs1ilAeBAmowTzuflv31Lvsh_J4QyGEOOJQ7btjaRD0&quot;);"></div>
+<div class="relative z-10 bg-primary/90 backdrop-blur-md p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="max-w-xl">
+<h2 class="font-headline-md text-on-primary mb-4 text-xl md:text-[28px]">Benefícios Incluídos em Todos os Planos</h2>
+<p class="text-primary-fixed text-sm md:text-body-lg">Garantimos as ferramentas necessárias para uma separação eficiente e certificamos o seu impacto ambiental positivo.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-6 w-full md:w-auto">
+<div class="flex items-center gap-3 bg-surface/10 rounded-lg p-4 backdrop-blur-sm border border-surface/20">
+<span class="material-symbols-outlined text-secondary-fixed text-[32px]">recycling</span>
+<span class="text-on-primary font-label-md">Sacos &amp; Contentores</span>
+</div>
+<div class="flex items-center gap-3 bg-surface/10 rounded-lg p-4 backdrop-blur-sm border border-surface/20">
+<span class="material-symbols-outlined text-secondary-fixed text-[32px]">workspace_premium</span>
+<span class="text-on-primary font-label-md">Certificado Mensal</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary-container dark:bg-tertiary text-on-tertiary-container dark:text-tertiary-fixed w-full mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-12 max-w-max-width mx-auto gap-gutter">
+<div class="font-headline-md text-headline-md text-secondary-fixed text-center md:text-left">
+                Reciclar Para Brilhar
+            </div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="text-on-tertiary-container/80 dark:text-tertiary-fixed/80 hover:text-secondary-fixed transition-colors font-label-md text-label-md" href="#">Privacidade</a>
+<a class="text-on-tertiary-container/80 dark:text-tertiary-fixed/80 hover:text-secondary-fixed transition-colors font-label-md text-label-md" href="#">Termos de Serviço</a>
+<a class="text-on-tertiary-container/80 dark:text-tertiary-fixed/80 hover:text-secondary-fixed transition-colors font-label-md text-label-md" href="#">Contactos</a>
+</nav>
+<div class="font-body-md text-body-md text-center md:text-right text-sm opacity-80">
+                © 2024 Cooperativa Ambiental Reciclar Para Brilhar Angola. Todos os direitos reservados.
+            </div>
+</div>
+</footer>
+
+
+
+
+</body></html>
